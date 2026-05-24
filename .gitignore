@@ -1,0 +1,14 @@
+/target
+**/*.rs.bk
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local runtime output — don't commit downloaded matches
+/matches/
+/salts.jsonl
+
+# IDE
+.idea/
+.vscode/
+*.iml

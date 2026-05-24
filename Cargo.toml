@@ -1,0 +1,31 @@
+[package]
+name = "demgg-collector"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Local Deadlock match metadata collector for tournament observers"
+repository = "https://github.com/Monerlo/demgg-collector"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["deadlock", "esports", "steam", "replay", "tournament"]
+categories = ["command-line-utilities"]
+
+[[bin]]
+name = "demgg-collector"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+chrono = { version = "0.4", features = ["serde"] }
+memchr = "2"
+notify = "6"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = "3"
+steamlocate = "2"
+walkdir = "2"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
