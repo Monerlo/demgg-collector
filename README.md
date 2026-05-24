@@ -6,19 +6,17 @@ Watches Steam's HTTP cache and mirrors `.meta.bz2` files from Valve's replay CDN
 
 ## Install
 
-### Windows (PowerShell)
+Download the latest build for your platform from [Releases](https://github.com/Monerlo/demgg-collector/releases/latest):
 
-```powershell
-irm https://github.com/Monerlo/demgg-collector/releases/latest/download/demgg-collector-installer.ps1 | iex
-```
+- **Windows** — `demgg-collector-vX.Y.Z-x86_64-pc-windows-msvc.zip`
+- **Linux** — `demgg-collector-vX.Y.Z-x86_64-unknown-linux-gnu.tar.gz`
+- **macOS (Apple Silicon)** — `demgg-collector-vX.Y.Z-aarch64-apple-darwin.tar.gz`
 
-### Linux / macOS
+Extract the archive anywhere, then run `demgg-collector` (or `demgg-collector.exe` on Windows).
 
-```bash
-curl -fsSL https://github.com/Monerlo/demgg-collector/releases/latest/download/demgg-collector-installer.sh | sh
-```
+> On Windows, SmartScreen may warn that the publisher is unknown — click **More info → Run anyway**. The binary is unsigned; if you don't trust it, build from source (see below).
 
-### From source (requires Rust toolchain)
+### From source (requires Rust 1.75+)
 
 ```bash
 cargo install --git https://github.com/Monerlo/demgg-collector
